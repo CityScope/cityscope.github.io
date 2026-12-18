@@ -1,6 +1,6 @@
 # CityScope
 
-[CityScope](https://cityscope.media.mit.edu/) brings together open-source software, physical models, and simulation tools for urban planning. The [City Science group](https://www.media.mit.edu/groups/city-science/overview/) at the MIT Media Lab develops these tools with partners around the world.
+[CityScope](https://cityscope.media.mit.edu/) brings together open-source platforms, tools, and interactive models for urban decision making. The [City Science Center](https://www.media.mit.edu/groups/city-science/overview/) at the MIT Media Lab develops these tools with partners around the world.
 
 - [Explore the projects](https://www.media.mit.edu/projects/cityscope/overview/)
 - [Read the publications](https://cityscope.media.mit.edu/#publications)

@@ -80,8 +80,20 @@ h1 {
   max-width: min(42%, 22em);
   text-wrap: pretty;
 }
-#projects, .more { text-decoration: underline; }
-#projects { align-self: flex-start; font-weight: 500; letter-spacing: -.02em; }
+#projects {
+  align-self: flex-start;
+  max-width: 100%;
+  padding: .78em 1.2em;
+  border: 1px solid white;
+  border-radius: 6px;
+  background: black;
+  color: white;
+  font-weight: 500;
+  letter-spacing: -.015em;
+  text-align: center;
+  text-wrap: balance;
+}
+#projects:focus-visible { outline-color: white; }
 
 /* Publications */
 section { padding-top: clamp(50px, 5vw, 84px); }
@@ -112,7 +124,6 @@ h2 { font-size: clamp(2.3rem, 3.8vw, 4rem); font-weight: 500; letter-spacing: -.
 .search input::-webkit-search-cancel-button { filter: grayscale(100%) brightness(0); }
 .search span { font: .8rem ui-monospace, monospace; }
 .empty { padding: 1.5rem 0; }
-.more { display: inline-block; margin-top: 2rem; font-weight: 500; }
 ul { border-top: 2px solid black; }
 li { border-bottom: 1px solid black; }
 .paper {
@@ -136,7 +147,7 @@ time { font: 1rem/1.7 ui-monospace, monospace; }
 footer { padding-block: 44px 64px; }
 @media (hover: hover) {
   nav a:hover, footer a:hover, .paper:hover h3 { text-decoration: underline; }
-  #projects:hover, .more:hover { text-decoration-thickness: 2px; }
+  #projects:hover { background: white; color: black; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
